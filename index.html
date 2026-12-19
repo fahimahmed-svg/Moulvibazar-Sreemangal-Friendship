@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#14243b">
+<title>Moulvibazar Friendship</title>
+<style>
+:root{--navy:#14243b;--navy2:#203b5d;--gold:#e8c47d;--cream:#fffaf0;--ink:#17263b;--muted:#64748b;--line:#e6eaf0;--pink:#d85c83;--blue:#3478c8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali","Hind Siliguri",sans-serif;color:var(--ink);background:#f5f7fb}
+.hero{position:relative;overflow:hidden;color:white;background:linear-gradient(120deg,rgba(12,28,49,.94),rgba(23,54,83,.86)),radial-gradient(circle at 80% 20%,#7895a5,transparent 35%),linear-gradient(135deg,#263f56,#9c8062);min-height:330px}
+.hero:before{content:"মৌলভীবাজার  •  শ্রীমঙ্গল";position:absolute;inset:auto -10px 12px 0;text-align:center;font-size:clamp(28px,7vw,76px);font-weight:900;letter-spacing:2px;color:rgba(255,255,255,.075);white-space:nowrap;pointer-events:none}
+.topbar{max-width:1100px;margin:auto;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative;z-index:1}
+.brand{font-weight:900;letter-spacing:.2px;font-size:18px}.brand span{color:var(--gold)}
+.live{display:flex;gap:8px;align-items:center;border:1px solid #ffffff38;background:#ffffff12;padding:8px 12px;border-radius:99px;font-size:13px}
+.dot{width:8px;height:8px;border-radius:50%;background:#54df9a;box-shadow:0 0 0 4px #54df9a25}
+.hero-content{position:relative;z-index:1;text-align:center;max-width:800px;margin:32px auto 0;padding:12px 20px 60px}
+.eyebrow{color:var(--gold);font-weight:700;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(32px,7vw,58px);line-height:1.12;margin:12px 0;color:#fff}.hero p{color:#e7edf5;font-size:16px;margin:8px 0 22px}
+.pills{display:flex;justify-content:center;gap:9px;flex-wrap:wrap}.pill{border:1px solid #ffffff55;border-radius:99px;padding:8px 13px;font-size:13px;background:#ffffff10}
+.wrap{max-width:1100px;margin:-24px auto 50px;padding:0 18px;position:relative}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px}.stat,.panel,.feature{background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 24px #17263b0a}
+.stat{padding:17px;text-align:center}.stat strong{display:block;font-size:24px;color:var(--navy)}.stat small{color:var(--muted)}
+.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.panel{padding:22px}.panel h2{font-size:20px;margin:0 0 5px}.sub{color:var(--muted);font-size:13px;margin:0 0 18px}
+label{font-size:13px;font-weight:700;display:block;margin:13px 0 7px}input,select,textarea{width:100%;border:1px solid #dce2ea;border-radius:11px;padding:12px 13px;font:inherit;font-size:14px;background:#fff;color:var(--ink);outline:none}input:focus,select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #3478c81a}
+.choice{display:flex;gap:9px}.choice label{flex:1;margin:0;border:1px solid #dce2ea;border-radius:11px;padding:12px;text-align:center;cursor:pointer;font-weight:600}.choice input{width:auto;margin-right:6px;accent-color:var(--blue)}
+.btn{border:0;border-radius:12px;padding:12px 16px;font:inherit;font-weight:750;cursor:pointer;background:var(--navy);color:white}.btn:hover{filter:brightness(1.12)}.btn.gold{background:var(--gold);color:#2a2a2a}.btn.outline{background:#fff;color:var(--navy);border:1px solid #dce2ea}.btn:disabled{opacity:.5;cursor:not-allowed}.full{width:100%;margin-top:18px}
+.notice{background:#fff7e8;border:1px solid #f3dfb7;color:#76551e;border-radius:12px;padding:11px 13px;font-size:12px;line-height:1.6;margin-top:15px}
+.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.feature{box-shadow:none;padding:15px}.feature b{display:block;margin-bottom:4px}.feature span{font-size:12px;color:var(--muted)}
+.chat-preview{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:14px}.chat-head{background:#f7f9fc;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;font-size:13px}.chat-body{padding:14px;min-height:125px;background:#fff}.bubble{padding:9px 12px;border-radius:13px;background:#eef3f9;display:inline-block;font-size:13px;margin:5px 0;max-width:85%}.bubble.me{display:block;margin-left:auto;background:#e6f1ff;width:max-content}.chat-input{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}.chat-input input{padding:10px}.mic{width:42px;flex:0 0 42px;background:#fceaf0;color:#a92d59;border:0;border-radius:11px;font-size:18px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:22px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:span 2}.hero-content{margin-top:20px}.panel{padding:18px}}
+@media(max-width:420px){.topbar{padding:15px}.brand{font-size:15px}.live{font-size:11px;padding:7px 9px}.feature-list{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="topbar">
+    <div class="brand">MOULVIBAZAR <span>FRIENDSHIP</span></div>
+    <div class="live"><i class="dot"></i><span>লাইভ অনলাইন: সংযোগের অপেক্ষায়</span></div>
+  </div>
+  <div class="hero-content">
+    <div class="eyebrow">MOULVIBAZAR • SREEMANGAL</div>
+    <h1>Welcome to<br>Moulvibazar Friendship</h1>
+    <p>মৌলভীবাজার ও শ্রীমঙ্গলের বন্ধুদের মিলনমেলা</p>
+    <div class="pills"><span class="pill">নতুন পরিচয়</span><span class="pill">সুন্দর বন্ধুত্ব</span><span class="pill">নিরাপদ যোগাযোগ</span></div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="stats">
+    <div class="stat"><strong>—</strong><small>এখন অনলাইনে</small></div>
+    <div class="stat"><strong>—</strong><small>মোট সদস্য</small></div>
+    <div class="stat"><strong>লাইভ</strong><small>অনলাইন অবস্থা সংযোগ হলে দেখাবে</small></div>
+  </section>
+  <section class="grid">
+    <div class="panel">
+      <h2>চ্যাট শুরু করতে পরিচয় দিন</h2>
+      <p class="sub">কোনো ইমেইল বা পাসওয়ার্ড লাগবে না। একটি Nickname, লিঙ্গ ও বয়স দিন।</p>
+      <form id="profileForm">
+        <label for="nickname">তোমার নাম / Nickname</label>
+        <input id="nickname" maxlength="24" placeholder="যেমন: Fahim" required>
+        <label>তুমি কে?</label>
+        <div class="choice">
+          <label><input type="radio" name="gender" value="Male" required> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+        </div>
+        <label for="age">তোমার বয়স</label>
+        <input id="age" type="number" min="18" max="99" placeholder="১৮ বা তার বেশি" required>
+        <label for="looking">কার সঙ্গে কথা বলতে চাও?</label>
+        <select id="looking" required><option value="">নির্বাচন করো</option><option>Male</option><option>Female</option><option>যেকোনো একজন</option></select>
+        <button class="btn full" type="submit">প্রবেশ করুন</button>
+      </form>
+      <div class="notice">নিরাপত্তা: এই ডেমোতে তথ্য সার্ভারে পাঠানো হয় না। বাস্তব সাইটে বয়সনীতি, রিপোর্ট, ব্লক এবং গোপনীয়তার নিয়ম কার্যকর করতে হবে।</div>
+      <div id="welcome" class="notice" hidden></div>
+    </div>
+    <div class="panel">
+      <h2>বন্ধুত্বের সুবিধা</h2>
+      <p class="sub">পরিচয় থেকে বন্ধুত্ব—এক জায়গায়।</p>
+      <div class="feature-list">
+        <div class="feature"><b>💬 Stranger Chat</b><span>পছন্দ অনুযায়ী নতুন মানুষের সঙ্গে চ্যাট</span></div>
+        <div class="feature"><b>🤝 Add Friend</b><span>ভালো লাগলে বন্ধুত্বের অনুরোধ</span></div>
+        <div class="feature"><b>✉️ Personal Message</b><span>বন্ধু হলে ব্যক্তিগত মেসেজ</span></div>
+        <div class="feature"><b>🎉 Party</b><span>বন্ধুদের নিয়ে পার্টি রুম</span></div>
+        <div class="feature"><b>🎙️ ৫ সেকেন্ড ভয়েস</b><span>ছোট ভয়েস মেসেজ পাঠানো</span></div>
+        <div class="feature"><b>🛡️ নিরাপত্তা</b><span>Block ও Report সুবিধা</span></div>
+      </div>
+      <div class="chat-preview">
+        <div class="chat-head"><b>চ্যাটের নমুনা</b><span style="color:#21845a">● Online</span></div>
+        <div class="chat-body"><div class="bubble">হ্যালো! কেমন আছো?</div><div class="bubble me">ভালো আছি, ধন্যবাদ।</div><div class="bubble">বন্ধু হতে চাও?</div></div>
+        <div class="chat-input"><input placeholder="মেসেজ লিখুন..." disabled><button class="mic" type="button" title="ভয়েস মেসেজ (ডেমো)" disabled>🎙</button></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>Welcome to Moulvibazar Friendship · মৌলভীবাজার • শ্রীমঙ্গল<br>একটি বন্ধুত্বের প্ল্যাটফর্ম</footer>
+<script>
+document.getElementById('profileForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const name=document.getElementById('nickname').value.trim();
+ const age=Number(document.getElementById('age').value);
+ const gender=document.querySelector('input[name="gender"]:checked');
+ const looking=document.getElementById('looking').value;
+ const box=document.getElementById('welcome');
+ if(!name||!gender||!looking||age<18||age>99){alert('সঠিক তথ্য দিন। এই সাইটের ডেমো ১৮+ ব্যবহারকারীদের জন্য।');return;}
+ box.hidden=false;
+ box.textContent='স্বাগতম, '+name+'! তোমার পরিচয় এই ব্রাউজারে শুধু এই ডেমোতে দেখানো হয়েছে। Stranger matching ও chat চালু করতে Supabase সংযোগ প্রয়োজন।';
+});
+</script>
+</body>
+</html>
